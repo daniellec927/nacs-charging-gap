@@ -149,7 +149,7 @@ Check the inferred schema before accepting: `latitude` and `longitude` must be n
 | `sql/01_profiling.sql` | Data quality checks — connector vocabulary, network access, staleness, duplicates |
 | `sql/02_corridor.sql` | Matches stations to route waypoints; builds `corridor_stations` |
 | `sql/03_funnel.sql` | Applies usability filters per cohort; builds `usable_stations` |
-| `sql/04_gaps.sql` | Longest gap between consecutive usable stations, per cohort |
+| `sql/04_gap_analysis.sql` | Longest gap between consecutive usable stations, per cohort |
 
 ### 6. Visualize
 
@@ -209,7 +209,7 @@ Export result tables to `data/tableau/` and open in Tableau Public.
 │   ├── 01_profiling.sql
 │   ├── 02_corridor.sql
 │   ├── 03_funnel.sql
-│   └── 04_gaps.sql
+│   └── 04_gap_analysis.sql
 ├── requirements.txt
 ├── .gitignore
 └── README.md
